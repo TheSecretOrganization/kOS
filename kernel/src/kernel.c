@@ -24,7 +24,7 @@ void kernel_main(const multiboot_info_t* mbd, uint32_t magic) {
 	pmm_init(total_mem);
 	paging_init();
 
-	tty_set_color(VGA_COLOR_WHITE, VGA_COLOR_LIGHT_BLUE);
+	tty_set_color(VGA_COLOR_WHITE, VGA_COLOR_BLUE);
 	printf("%d\n%s\n", 42, "Hello World!");
 	tty_set_color(VGA_COLOR_LIGHT_GREY, VGA_COLOR_BLACK);
 	tty_print_prompt();
